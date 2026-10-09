@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Data & Database (向量库与原始大文件数据)
+data/
+staging_cache/
+
+# Logs & temp (所有运行与测试日志)
+*.log
+logs/
+.pytest_cache/
+.coverage
+
+# Sensitive environment variables (敏感环境变量与凭据)
+.env
+.env.local
+*.pem
+*.key
